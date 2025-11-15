@@ -1,0 +1,22 @@
+{
+  "name": "week_32",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "tsc -b && node dist/index.js",
+    "producer": "tsc -b && node dist/producer.js",
+    "consumer": "tsc -b && node dist/consumer.js",
+    "produce:user": "tsc -b && node dist/producer-user.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.1.0",
+    "kafka": "^0.2.3",
+    "kafkajs": "^2.2.4"
+  }
+}
